@@ -42,7 +42,7 @@ export default function Home() {
         <div className="hero-actions"><a className="button button-primary" href="/about">DISCOVER OUR SCHOOL <span>↗</span></a><a className="button button-light" href="/admissions">ADMISSIONS INFORMATION</a></div>
         <small className="hero-note">CRECHE · NURSERY · PRIMARY EDUCATION</small>
       </div>
-      <div className="hero-image"><div className="logo-frame"><Image src="/Smiling%20School%20Heroes%20in%20Green%20Uniforms.png" alt="Hero of Knowledge School boy and girl standing side by side with hands down in school uniform" width={1086} height={1448} priority /></div><div className="image-caption">A PLACE TO LEARN, GROW AND BELONG</div></div>
+      <div className="hero-image"><div className="logo-frame"><Image src="/assets/hero-home-students.png" alt="Hero of Knowledge School boy and girl standing side by side with hands down in school uniform" width={1086} height={1448} priority /></div><div className="image-caption">A PLACE TO LEARN, GROW AND BELONG</div></div>
       <div className="hero-foot"><span>01 / WELCOME</span><span>EXPLORE OUR SCHOOL ↓</span></div>
     </section>
 
