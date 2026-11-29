@@ -175,12 +175,7 @@ body{
   font-weight:850;
   letter-spacing:2px;
 }
-.hero .eyebrow:before{
-  content:"";
-  width:27px;
-  height:2px;
-  background:var(--gold);
-}
+.hero .eyebrow:before{display:none;content:none;}
 .hero h1{
   font-weight:850;
   line-height:1.04;
