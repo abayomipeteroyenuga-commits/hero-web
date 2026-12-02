@@ -942,3 +942,19 @@ footer{font-size:14px}
 @media(prefers-reduced-motion:reduce){
  .site-header .nav-item>a,.site-header .nav-item>button,.button,.header-cta{transition:none}
 }
+
+/* Site-wide footer and bottom call-to-action contrast fix */
+.route-actions .button,
+.route-actions .button *,
+.route-actions a.button,
+.route-actions a.button span {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+footer,
+footer *,
+.route-footer,
+.route-footer * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
