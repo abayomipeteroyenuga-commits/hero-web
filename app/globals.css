@@ -338,3 +338,31 @@ footer{background:#04132f}
   .hero-image .hero-students-frame img{max-height:480px}
   .hero-image .image-caption{right:0;bottom:8px}
 }
+
+
+/* Online admissions enquiry form */
+.admission-form-section{display:grid;grid-template-columns:minmax(240px,.78fr) minmax(0,1.22fr);gap:clamp(28px,6vw,76px);max-width:1240px;margin:0 auto;padding:12px 0 42px;align-items:start}
+.admission-form-intro{position:sticky;top:30px}
+.admission-form-intro h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-1.5px;color:var(--navy);margin:15px 0}
+.admission-form-intro h2 em{color:#b28a2e}
+.admission-form-intro>p{color:var(--muted);line-height:1.85;font-size:14px}
+.admission-note{margin-top:25px;padding:17px 18px;border-left:3px solid var(--gold);background:#f5f7fb;border-radius:0 9px 9px 0;color:#52627a;font-size:12px;line-height:1.8}
+.admission-form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,34px);box-shadow:0 16px 44px rgba(7,27,73,.07)}
+.admission-form-heading{display:flex;gap:14px;align-items:center;margin:0 0 22px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.admission-form-heading:not(:first-child){margin-top:34px}
+.admission-form-heading>span{display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;border-radius:10px;background:#edf2fa;color:var(--blue);font-weight:900;font-size:12px}
+.admission-form-heading h3{margin:0;color:var(--navy);font-size:17px;font-weight:850}
+.admission-form-heading p{margin:4px 0 0;color:var(--muted);font-size:11px}
+.admission-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.admission-fields label{display:flex;flex-direction:column;gap:8px;color:#263958;font-size:12px;font-weight:750}
+.admission-fields .admission-wide{grid-column:1/-1}
+.admission-field{width:100%;min-height:46px;border:1px solid #dce3ed;border-radius:8px;padding:12px 13px;background:#fbfcfe;color:#172b4d;font:inherit;font-size:13px;outline:none}
+.admission-field:focus{border-color:#4776c2;box-shadow:0 0 0 3px rgba(71,118,194,.12);background:#fff}
+textarea.admission-field{resize:vertical;min-height:86px}
+.admission-consent{display:flex;align-items:flex-start;gap:10px;margin:25px 0;color:#53637a;font-size:11px;line-height:1.7}
+.admission-consent input{margin-top:3px;accent-color:var(--blue)}
+.admission-submit{border:0;cursor:pointer;min-height:48px}
+.admission-success{padding:12px 14px;background:#eef8f1;color:#22613b;border-radius:8px;font-size:12px;line-height:1.6}
+.admission-privacy{margin:15px 0 0;color:#8190a4;font-size:10px;line-height:1.7}
+@media(max-width:800px){.admission-form-section{grid-template-columns:1fr;gap:24px}.admission-form-intro{position:static}.admission-form-intro h2{max-width:550px}}
+@media(max-width:480px){.admission-fields{grid-template-columns:1fr}.admission-fields .admission-wide{grid-column:auto}.admission-form{padding:20px 16px}.admission-submit{width:100%;justify-content:center}}
