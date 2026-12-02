@@ -632,3 +632,26 @@ h1,h2,h3,h4,h5,h6,.split h2,.contact-card h3,.faq-intro h2,
     margin:0 auto;
   }
 }
+
+
+/* Blend founder portrait cards with the school's navy, blue and gold identity */
+.founder-portrait{
+  background:linear-gradient(145deg,#f7f9fd 0%,#eaf0f8 100%);
+  border:1px solid #d8e1ee;
+  border-top:3px solid var(--gold);
+  border-radius:12px;
+  box-shadow:0 10px 26px rgba(7,27,73,.10);
+  overflow:hidden;
+}
+.founder-portrait img{
+  background:linear-gradient(180deg,#f7f9fd 0%,#eaf0f8 100%);
+  padding:7px;
+  object-fit:contain;
+  border-radius:9px 9px 0 0;
+}
+.founder-caption{
+  background:linear-gradient(120deg,#071b49 0%,#174b87 100%);
+  border-top:1px solid rgba(217,173,67,.55);
+  color:#fff;
+}
+.founder-caption span{color:#f2d58c}
