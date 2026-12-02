@@ -591,3 +591,44 @@ h1,h2,h3,h4,h5,h6,.split h2,.contact-card h3,.faq-intro h2,
 @media(max-width:900px){
   .founder-portraits{width:100%;max-width:190px;margin:0 auto}
 }
+
+
+/* Keep the two founder passport portraits side by side */
+.founder-portraits{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  width:100%;
+  max-width:360px;
+  gap:12px;
+  align-items:start;
+}
+.founder-portrait{
+  width:100%;
+  max-width:none;
+  min-width:0;
+}
+.founder-portrait img{
+  width:100%;
+  aspect-ratio:3/4;
+  height:auto;
+  object-fit:cover;
+  object-position:center top;
+}
+.founder-caption{
+  padding:10px 8px 11px;
+}
+.founder-caption strong{
+  font-size:clamp(9px,1.1vw,12px);
+  letter-spacing:.2px;
+}
+.founder-caption span{font-size:10px}
+@media(max-width:900px){
+  .founder-portraits{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    width:100%;
+    max-width:360px;
+    gap:10px;
+    margin:0 auto;
+  }
+}
