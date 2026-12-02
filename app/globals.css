@@ -388,3 +388,8 @@ textarea.admission-field{resize:vertical;min-height:86px}
 .faq-cta .button{white-space:nowrap}
 @media(max-width:800px){.faq-section{grid-template-columns:1fr;gap:20px}.faq-intro{position:static}.faq-intro h2{max-width:580px}.faq-cta{grid-column:auto}}
 @media(max-width:520px){.faq-question{grid-template-columns:27px minmax(0,1fr) 26px;gap:9px;padding:16px 0;font-size:13px}.faq-answer{padding:0 34px 16px 36px}.faq-cta{align-items:flex-start;flex-direction:column;padding:19px}.faq-cta .button{width:100%;justify-content:center}}
+
+
+/* Prominent homepage welcome heading */
+.hero-welcome-label{display:inline-block;font-size:clamp(15px,1.45vw,19px);line-height:1.35;letter-spacing:2px;font-weight:800;color:#9a711b;margin-bottom:2px}
+@media(max-width:640px){.hero-welcome-label{font-size:15px;letter-spacing:1.35px}}
