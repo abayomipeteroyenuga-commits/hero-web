@@ -560,3 +560,34 @@ h1,h2,h3,h4,h5,h6,.split h2,.contact-card h3,.faq-intro h2,
 @media(forced-colors:active){
   .hero-welcome-label,.eyebrow,.faq-number,.button,.header-cta{forced-color-adjust:auto}
 }
+
+
+/* Compact passport-style founder portraits */
+.founder-portraits{
+  width:100%;
+  max-width:190px;
+  gap:18px;
+  align-items:center;
+}
+.founder-portrait{
+  width:100%;
+  max-width:170px;
+  border-radius:10px;
+}
+.founder-portrait img{
+  width:100%;
+  height:auto;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  object-position:center top;
+  background:#fff;
+}
+.founder-caption{
+  padding:11px 12px 12px;
+  gap:4px;
+}
+.founder-caption strong{font-size:12px;line-height:1.35}
+.founder-caption span{font-size:11px}
+@media(max-width:900px){
+  .founder-portraits{width:100%;max-width:190px;margin:0 auto}
+}
