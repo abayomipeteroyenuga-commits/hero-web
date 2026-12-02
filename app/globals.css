@@ -664,3 +664,41 @@ h1,h2,h3,h4,h5,h6,.split h2,.contact-card h3,.faq-intro h2,
 .founder-caption{background:transparent!important;border:0!important;border-top:0!important;border-bottom:0!important;border-radius:0!important;box-shadow:none!important;color:var(--navy)!important;padding:10px 0 0!important}
 .founder-caption strong{color:var(--navy)!important}
 .founder-caption span{color:#76520c!important}
+
+
+/* Founders Corner: restore clean navy portrait cards */
+.founder-portrait{
+  background:#071b49!important;
+  border:1px solid #173b78!important;
+  border-top:4px solid #d9ad43!important;
+  border-radius:12px!important;
+  box-shadow:0 12px 28px rgba(7,27,73,.16)!important;
+  overflow:hidden!important;
+}
+.founder-portrait img{
+  display:block;
+  width:100%;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  object-position:center top;
+  background:#071b49!important;
+  border:0!important;
+  border-radius:0!important;
+  padding:8px!important;
+  box-shadow:none!important;
+}
+.founder-caption{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  padding:12px 9px 14px!important;
+  background:#071b49!important;
+  border:0!important;
+  border-top:1px solid rgba(217,173,67,.55)!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  color:#fff!important;
+  text-align:center;
+}
+.founder-caption strong{color:#fff!important}
+.founder-caption span{color:#f2d58c!important}
