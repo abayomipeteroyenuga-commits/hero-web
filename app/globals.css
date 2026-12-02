@@ -464,3 +464,23 @@ button,input,select,textarea{font-family:var(--font-sans)}
 .hero-welcome-label{font-size:clamp(25px,2.55vw,34px);font-weight:900;letter-spacing:2.25px;line-height:1.2;margin-bottom:10px}
 @media(max-width:760px){.hero-welcome-label{font-size:clamp(20px,5.3vw,25px);letter-spacing:1.5px;line-height:1.25}}
 @media(max-width:430px){.hero-welcome-label{font-size:19px;letter-spacing:1.1px}}
+
+
+/* Make the homepage welcome line unmistakably larger */
+.hero-copy .hero-welcome-label{
+  display:block !important;
+  width:100%;
+  max-width:100%;
+  font-size:clamp(30px,3.1vw,42px) !important;
+  font-weight:950 !important;
+  line-height:1.12 !important;
+  letter-spacing:1.4px !important;
+  margin:0 0 16px !important;
+  white-space:normal;
+}
+@media(max-width:760px){
+  .hero-copy .hero-welcome-label{font-size:clamp(23px,6vw,30px) !important;line-height:1.18 !important;letter-spacing:1px !important;margin-bottom:12px !important}
+}
+@media(max-width:430px){
+  .hero-copy .hero-welcome-label{font-size:23px !important;letter-spacing:.7px !important}
+}
