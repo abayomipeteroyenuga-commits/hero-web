@@ -36,7 +36,7 @@ export default function Home() {
 
     <section className="hero" id="home">
       <div className="hero-copy">
-        <label className="eyebrow">WELCOME TO HERO OF KNOWLEDGE SCHOOL</label>
+        <label className="eyebrow hero-welcome-label">WELCOME TO HERO OF KNOWLEDGE SCHOOL</label>
         <h1>Where bright beginnings become <em>bold futures.</em></h1>
         <p>Welcome to Hero of Knowledge Nursery and Primary School. We are committed to providing a supportive learning environment where every child is encouraged to develop knowledge, confidence, strong character and a lifelong love of learning.</p>
         <div className="hero-actions"><a className="button button-primary" href="/about">DISCOVER OUR SCHOOL <span>↗</span></a><a className="button button-light" href="/admissions">ADMISSIONS INFORMATION</a></div>
