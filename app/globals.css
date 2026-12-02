@@ -702,3 +702,32 @@ h1,h2,h3,h4,h5,h6,.split h2,.contact-card h3,.faq-intro h2,
 }
 .founder-caption strong{color:#fff!important}
 .founder-caption span{color:#f2d58c!important}
+
+
+/* Homepage: frame the children's welcome photograph in the same navy-and-gold style */
+.hero-image .logo-frame{
+  width:min(100%,480px)!important;
+  padding:12px!important;
+  background:#071b49!important;
+  border:1px solid #173b78!important;
+  border-top:5px solid #d9ad43!important;
+  border-radius:14px!important;
+  box-shadow:0 18px 42px rgba(7,27,73,.18)!important;
+  overflow:hidden!important;
+}
+.hero-image .logo-frame img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:520px;
+  object-fit:contain;
+  background:#fff!important;
+  border:0!important;
+  border-radius:7px!important;
+  box-shadow:none!important;
+  mix-blend-mode:normal!important;
+}
+@media(max-width:760px){
+  .hero-image .logo-frame{width:min(100%,390px)!important;padding:9px!important;border-radius:12px!important}
+  .hero-image .logo-frame img{max-height:480px}
+}
