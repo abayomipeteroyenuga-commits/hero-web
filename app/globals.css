@@ -655,3 +655,12 @@ h1,h2,h3,h4,h5,h6,.split h2,.contact-card h3,.faq-intro h2,
   color:#fff;
 }
 .founder-caption span{color:#f2d58c}
+
+
+/* Founders Corner: remove all portrait boxes and let photos sit on page background */
+.founder-portraits{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+.founder-portrait{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
+.founder-portrait img{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important}
+.founder-caption{background:transparent!important;border:0!important;border-top:0!important;border-bottom:0!important;border-radius:0!important;box-shadow:none!important;color:var(--navy)!important;padding:10px 0 0!important}
+.founder-caption strong{color:var(--navy)!important}
+.founder-caption span{color:#76520c!important}
