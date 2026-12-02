@@ -958,3 +958,31 @@ footer *,
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
+
+/* Final global contrast enforcement: inner-page action links and every footer */
+.inner-page .route-actions a.button,
+.inner-page .route-actions a.button:link,
+.inner-page .route-actions a.button:visited,
+.inner-page .route-actions a.button:hover,
+.inner-page .route-actions a.button:focus,
+.inner-page .route-actions a.button:active,
+.inner-page .route-actions a.button *,
+.inner-page .route-actions a.button-primary,
+.inner-page .route-actions a.button-primary * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+}
+.inner-page .route-footer,
+.inner-page .route-footer *,
+.inner-page footer a,
+.inner-page footer span {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+}
+.inner-page .route-footer a:hover,
+.inner-page .route-footer a:focus {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
