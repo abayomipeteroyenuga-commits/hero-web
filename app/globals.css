@@ -484,3 +484,79 @@ button,input,select,textarea{font-family:var(--font-sans)}
 @media(max-width:430px){
   .hero-copy .hero-welcome-label{font-size:23px !important;letter-spacing:.7px !important}
 }
+
+
+/* Site-wide text colour and contrast refinement */
+:root{
+  --ink:#172b49;
+  --muted:#52627a;
+  --blue:#174b9b;
+  --gold-text:#76520c;
+  --line:#dfe6ef;
+}
+/* Light backgrounds: use consistently dark, readable text */
+body,.inner-page{color:#172b49;background:#fff}
+p,.route-copy p,.founders-copy p,.feature-grid p,.contact-card p,
+.contact-card small,.faq-intro p,.faq-answer p,.admission-form-intro>p,
+.admission-note,.admission-consent,.admission-privacy,.calendar,
+.not-found-page>p:not(.not-found-code){
+  color:#52627a;
+}
+h1,h2,h3,h4,h5,h6,.split h2,.contact-card h3,.faq-intro h2,
+.admission-form-intro h2,.admission-form-heading h3{
+  color:#071b49;
+}
+.eyebrow,.hero .eyebrow,.section .eyebrow,.admissions .eyebrow,
+.feature-grid article>b,.faq-number,.steps article>b{
+  color:#76520c;
+}
+.hero-welcome-label{color:#76520c}
+.hero-note{color:#58677c}
+.topbar{color:#f4d477}
+.topbar span:nth-child(2),.topbar a{color:#fff}
+.brand,.brand b{color:#071b49}
+.brand small{color:#174b9b}
+.nav-item>a,.nav-item>button,.route-nav a,.dropdown a{color:#344762}
+.nav-item>a:hover,.nav-item>button:hover,.dropdown a:hover{color:#174b9b}
+.quick-links b,.feature-grid article>b,.text-link,.faq-number{color:#76520c}
+.quick-links span,.parent-links a,.faq-question,.faq-cta strong{color:#071b49}
+.quick-links small,.parent-links small{color:#52627a}
+.button,.header-cta,.button-primary{color:#fff}
+.button-light{color:#071b49;background:#fff}
+.button-gold{color:#071b49;background:#e9bd4e}
+.button span,.header-cta span{color:#f4d477}
+.founders,.news,.admissions,footer,.route-aside,.founder-caption{
+  color:#f8fafc;
+}
+.founders h2,.news h2,.admissions h2,.route-aside h2{color:#fff}
+.founders p,.news .split p,.admissions p,.steps small,
+.footer-brand p,.footer-column a,.footer-bottom,.route-footer,
+.route-aside p{color:#d4deed}
+.signature,.footer-column b,.route-footer span:nth-child(2),
+.founder-caption span{color:#f4d477}
+.values-grid article:nth-child(1){color:#fff}
+.values-grid article:nth-child(2){color:#5a410b}
+.values-grid article:nth-child(3){color:#702522}
+.gallery-grid article{color:#12316b}
+.gallery-grid article:nth-child(2){color:#65480b}
+.gallery-grid article:nth-child(3){color:#702522}
+.gallery-grid article:nth-child(4){color:#285333}
+.admission-fields label{color:#263958}
+.admission-field{color:#172b49}
+.admission-field::placeholder{color:#68788f;opacity:1}
+.admission-form-heading p,.admission-privacy{color:#596a82}
+.admission-consent{color:#465872}
+.admission-note{color:#465872;background:#f3f6fb}
+.faq-toggle{color:#174b9b}
+.faq-item.is-open .faq-question{color:#174b9b}
+.faq-cta p{color:#52627a}
+.contact-card small,.footer-column a,.footer-bottom{opacity:1}
+.mrs-photo-placeholder{color:#465872}
+.mrs-photo-placeholder span{color:#174b9b}
+.not-found-code{color:#174b9b}
+.route-copy a,.calendar a{color:#174b9b}
+.route-copy a:hover,.calendar a:hover{text-decoration:underline}
+::selection{background:#dce8fb;color:#071b49}
+@media(forced-colors:active){
+  .hero-welcome-label,.eyebrow,.faq-number,.button,.header-cta{forced-color-adjust:auto}
+}
