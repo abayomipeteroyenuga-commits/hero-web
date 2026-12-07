@@ -34,15 +34,10 @@ export default function Home() {
       <a className="header-cta" href="/admissions">ENQUIRE NOW <span>↗</span></a>
     </header>
 
-    <section className="hero" id="home">
-      <div className="hero-copy">
-        <label className="eyebrow hero-welcome-label">WELCOME TO HERO OF KNOWLEDGE SCHOOL</label>
-        <h1>Building a foundation for a <em>brighter future.</em></h1>
-        <p>At Hero of Knowledge School, we provide a caring and inspiring learning environment where children build knowledge, confidence, strong character and a lifelong love of learning.</p>
-        <div className="hero-actions"><a className="button button-primary" href="/admissions">APPLY FOR ADMISSION <span>↗</span></a><a className="button button-light" href="/about">EXPLORE OUR SCHOOL</a></div>
-        <small className="hero-note">CRECHE · NURSERY · PRIMARY EDUCATION</small>
+    <section className="hero hero-welcome-only" id="home" aria-label="Welcome to Hero of Knowledge School">
+      <div className="hero-copy hero-welcome-only-copy">
+        <h1 className="hero-welcome-slide">WELCOME TO HERO OF KNOWLEDGE SCHOOL</h1>
       </div>
-      <div className="hero-foot"><span>01 / OUR SCHOOL</span><span>EXPLORE OUR SCHOOL ↓</span></div>
     </section>
 
     <section className="section home-welcome">
