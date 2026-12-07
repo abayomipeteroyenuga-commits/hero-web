@@ -1056,3 +1056,54 @@ footer *,
   .hero-actions .button{width:100%}
   .hero-foot{margin-top:35px}
 }
+
+
+/* Homepage hero: show only the animated welcome message, without a text card */
+.hero.hero-welcome-only{
+  min-height:clamp(560px,72vh,820px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 5%;
+}
+.hero-welcome-only .hero-welcome-only-copy{
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  backdrop-filter:none;
+}
+.hero-welcome-slide{
+  width:100%;
+  max-width:1100px;
+  margin:0 auto!important;
+  color:#071b49;
+  font-size:clamp(30px,5.2vw,68px)!important;
+  line-height:1.12;
+  font-weight:800;
+  letter-spacing:.015em;
+  text-align:center;
+  text-shadow:0 2px 18px rgba(255,255,255,.8);
+  animation:heroWelcomeSlideIn 1.15s cubic-bezier(.2,.75,.25,1) both;
+}
+@keyframes heroWelcomeSlideIn{
+  from{opacity:0;transform:translateX(-90px)}
+  to{opacity:1;transform:translateX(0)}
+}
+@media(max-width:760px){
+  .hero.hero-welcome-only{
+    min-height:560px;
+    padding:32px 6%;
+  }
+  .hero-welcome-slide{
+    font-size:clamp(27px,8vw,42px)!important;
+    line-height:1.18;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-welcome-slide{animation:none}
+}
