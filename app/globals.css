@@ -1199,3 +1199,53 @@ footer *,
   .hero-welcome-slide{font-size:27px!important}
   .hero.hero-welcome-only{min-height:480px}
 }
+
+
+/* Elegant welcome typography with a staggered word-by-word slide entrance */
+.hero-welcome-slide{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  column-gap:.24em;
+  row-gap:.08em;
+  max-width:1120px;
+  margin-inline:auto;
+  font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif!important;
+  font-weight:700!important;
+  font-size:clamp(36px,5.7vw,76px)!important;
+  letter-spacing:.012em!important;
+  line-height:1.14!important;
+  color:#09275c!important;
+  text-shadow:0 3px 22px rgba(255,255,255,.92),0 1px 2px rgba(7,27,73,.12);
+}
+.hero-welcome-slide span{
+  display:inline-block;
+  opacity:0;
+  animation:welcomeWordReveal .85s cubic-bezier(.2,.78,.22,1) forwards;
+}
+.hero-welcome-slide span:nth-child(1){animation-delay:.08s}
+.hero-welcome-slide span:nth-child(2){animation-delay:.22s}
+.hero-welcome-slide span:nth-child(3){animation-delay:.36s}
+.hero-welcome-slide span:nth-child(4){animation-delay:.50s}
+.hero-welcome-slide span:nth-child(5){animation-delay:.64s}
+.hero-welcome-slide span:nth-child(6){animation-delay:.78s}
+@keyframes welcomeWordReveal{
+  0%{opacity:0;transform:translate3d(-42px,16px,0);filter:blur(5px)}
+  100%{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+}
+@media(max-width:760px){
+  .hero-welcome-slide{
+    max-width:100%;
+    column-gap:.2em;
+    row-gap:.12em;
+    font-size:clamp(31px,8.8vw,48px)!important;
+    line-height:1.2!important;
+  }
+}
+@media(max-width:390px){
+  .hero-welcome-slide{font-size:clamp(28px,8vw,35px)!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-welcome-slide span{opacity:1;animation:none;filter:none}
+}
