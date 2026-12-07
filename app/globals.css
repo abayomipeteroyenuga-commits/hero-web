@@ -1290,3 +1290,17 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-sans)}
 @media(prefers-reduced-motion:reduce){
   .hero-welcome-slide span{opacity:1;animation:none;filter:none}
 }
+
+/* Refined welcome: slightly smaller cursive lettering */
+.hero-welcome-slide{
+  font-family:"Segoe Script","Brush Script MT","Lucida Handwriting",cursive!important;
+  font-size:clamp(32px,4.8vw,62px)!important;
+  font-weight:600!important;
+  letter-spacing:.01em!important;
+}
+@media(max-width:760px){
+  .hero-welcome-slide{font-size:clamp(26px,7vw,40px)!important}
+}
+@media(max-width:390px){
+  .hero-welcome-slide{font-size:clamp(24px,7vw,32px)!important}
+}
