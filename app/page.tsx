@@ -37,13 +37,13 @@ export default function Home() {
     <section className="hero" id="home">
       <div className="hero-copy">
         <label className="eyebrow hero-welcome-label">WELCOME TO HERO OF KNOWLEDGE SCHOOL</label>
-        <h1>Where bright beginnings become <em>bold futures.</em></h1>
-        <p>Welcome to Hero of Knowledge Nursery and Primary School. We are committed to providing a supportive learning environment where every child is encouraged to develop knowledge, confidence, strong character and a lifelong love of learning.</p>
-        <div className="hero-actions"><a className="button button-primary" href="/about">DISCOVER OUR SCHOOL <span>↗</span></a><a className="button button-light" href="/admissions">ADMISSIONS INFORMATION</a></div>
+        <h1>Building a foundation for a <em>brighter future.</em></h1>
+        <p>At Hero of Knowledge School, we provide a caring and inspiring learning environment where children build knowledge, confidence, strong character and a lifelong love of learning.</p>
+        <div className="hero-actions"><a className="button button-primary" href="/admissions">APPLY FOR ADMISSION <span>↗</span></a><a className="button button-light" href="/about">EXPLORE OUR SCHOOL</a></div>
         <small className="hero-note">CRECHE · NURSERY · PRIMARY EDUCATION</small>
       </div>
-      <div className="hero-image"><div className="logo-frame"><Image src="/assets/hero-home-students.png" alt="Hero of Knowledge School boy and girl standing side by side with hands down in school uniform" width={1086} height={1448} priority /></div></div>
-      <div className="hero-foot"><span>01 / WELCOME</span><span>EXPLORE OUR SCHOOL ↓</span></div>
+      <div className="hero-image"><div className="logo-frame"><Image src="/ChatGPT Image Dec 7, 2026, 04_07_25 PM.webp" alt="Hero of Knowledge School building with its white school bus" width={1600} height={1000} priority /></div></div>
+      <div className="hero-foot"><span>01 / OUR SCHOOL</span><span>EXPLORE OUR SCHOOL ↓</span></div>
     </section>
 
     <section className="section home-welcome">
