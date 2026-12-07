@@ -1249,3 +1249,11 @@ footer *,
 @media(prefers-reduced-motion:reduce){
   .hero-welcome-slide span{opacity:1;animation:none;filter:none}
 }
+
+
+/* Welcome heading: premium Playfair Display typography */
+.hero-welcome-slide{
+  font-family:"Playfair Display",Georgia,"Times New Roman",serif!important;
+  font-weight:700!important;
+  letter-spacing:.005em!important;
+}
