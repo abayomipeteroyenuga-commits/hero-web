@@ -42,7 +42,6 @@ export default function Home() {
         <div className="hero-actions"><a className="button button-primary" href="/admissions">APPLY FOR ADMISSION <span>↗</span></a><a className="button button-light" href="/about">EXPLORE OUR SCHOOL</a></div>
         <small className="hero-note">CRECHE · NURSERY · PRIMARY EDUCATION</small>
       </div>
-      <div className="hero-image"><div className="logo-frame"><Image src="/ChatGPT Image Dec 7, 2026, 04_07_25 PM.webp" alt="Hero of Knowledge School building with its white school bus" width={1600} height={1000} priority /></div></div>
       <div className="hero-foot"><span>01 / OUR SCHOOL</span><span>EXPLORE OUR SCHOOL ↓</span></div>
     </section>
 
