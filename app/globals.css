@@ -1257,3 +1257,5 @@ footer *,
   font-weight:700!important;
   letter-spacing:.005em!important;
 }
+
+.hero-welcome-slide{font-family:var(--font-playfair),Georgia,serif!important}
