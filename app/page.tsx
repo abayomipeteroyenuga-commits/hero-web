@@ -36,7 +36,7 @@ export default function Home() {
 
     <section className="hero hero-welcome-only" id="home" aria-label="Welcome to Hero of Knowledge School">
       <div className="hero-copy hero-welcome-only-copy">
-        <h1 className="hero-welcome-slide">WELCOME TO HERO OF KNOWLEDGE SCHOOL</h1>
+        <h1 className="hero-welcome-slide" aria-label="WELCOME TO HERO OF KNOWLEDGE SCHOOL"><span>WELCOME</span><span>TO</span><span>HERO</span><span>OF</span><span>KNOWLEDGE</span><span>SCHOOL</span></h1>
       </div>
     </section>
 
