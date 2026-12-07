@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import SiteHeader from "../components/site-header";
 import AdmissionForm from "../components/admission-form";
 import FaqSection from "../components/faq-section";
@@ -54,7 +53,7 @@ export default async function IndependentPage({ params }: Props) {
   return <main className="inner-page">
     <SiteHeader />
     <section className="route-hero"><div className="eyebrow">HERO OF KNOWLEDGE SCHOOL / {data.eyebrow}</div><h1>{data.title}</h1><p className="route-lead">{data.lead}</p></section>
-    <section className={slug === "gallery" ? "route-content gallery-route" : slug === "founders-corner" ? "route-content founders-layout" : "route-content"}>{slug === "admissions" ? <AdmissionForm /> : slug === "faqs" ? <FaqSection /> : slug === "gallery" ? <div className="gallery-grid gallery-photo-grid">{Array.from({length:8},(_,i)=><img className="gallery-photo" key={i} src={`/assets/gallery-${String(i+2).padStart(2,"0")}.jpg`} alt="Hero of Knowledge School pupils and activities" loading={i===0?"eager":"lazy"} />)}</div> : null}{slug === "founders-corner" && }<div className={slug === "faqs" ? "route-copy faq-route-copy" : slug === "founders-corner" ? "route-copy founders-copy" : "route-copy"}>{slug !== "faqs" && data.body.map((paragraph,i)=>slug === "founders-corner" && (i === 0 || i === 8) ? <h2 className="founder-message-heading" key={i}>{paragraph}</h2> : <p key={i}>{paragraph}</p>)}<div className="route-actions">{data.links.map(link=><Link className="button button-primary" key={link.href + link.label} href={link.href}>{link.label} ↗</Link>)}</div></div></section>
+    <section className={slug === "gallery" ? "route-content gallery-route" : slug === "founders-corner" ? "route-content founders-layout" : "route-content"}>{slug === "admissions" ? <AdmissionForm /> : slug === "faqs" ? <FaqSection /> : slug === "gallery" ? <div className="gallery-grid gallery-photo-grid">{Array.from({length:8},(_,i)=><img className="gallery-photo" key={i} src={`/assets/gallery-${String(i+2).padStart(2,"0")}.jpg`} alt="Hero of Knowledge School pupils and activities" loading={i===0?"eager":"lazy"} />)}</div> : null}<div className={slug === "faqs" ? "route-copy faq-route-copy" : slug === "founders-corner" ? "route-copy founders-copy" : "route-copy"}>{slug !== "faqs" && data.body.map((paragraph,i)=>slug === "founders-corner" && (i === 0 || i === 8) ? <h2 className="founder-message-heading" key={i}>{paragraph}</h2> : <p key={i}>{paragraph}</p>)}<div className="route-actions">{data.links.map(link=><Link className="button button-primary" key={link.href + link.label} href={link.href}>{link.label} ↗</Link>)}</div></div></section>
     <footer className="route-footer"><span>© {new Date().getFullYear()} Hero of Knowledge School</span><span>Website by ETHAN DIGITALS</span><Link href="/">BACK TO HOME ↑</Link></footer>
   </main>;
 }
