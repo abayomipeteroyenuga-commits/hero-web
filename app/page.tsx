@@ -34,15 +34,14 @@ export default function Home() {
       <a className="header-cta" href="/admissions">ENQUIRE NOW <span>↗</span></a>
     </header>
 
-    <section className="hero hero-welcome-only" id="home" aria-label="Hero of Knowledge School building">
-      <Image
+    <section className="school-building-showcase" id="home" aria-label="Hero of Knowledge School campus">
+      <img
         src="/assets/hero-school-building-bus.jpg"
         alt="Hero of Knowledge School building and school bus"
-        width={1536}
-        height={865}
-        priority
-        unoptimized
-        className="homepage-building-image"
+        width="1536"
+        height="865"
+        fetchPriority="high"
+        decoding="async"
       />
     </section>
 
