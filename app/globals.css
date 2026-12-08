@@ -1317,3 +1317,22 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-sans)}
 
 /* Final bright exterior treatment for the school homepage image */
 .hero::after{filter:brightness(1.28) contrast(1.08) saturate(1.10)!important}
+
+
+/* Restore a clearly visible school-building background on the homepage hero */
+.hero.hero-welcome-only::after{
+  content:"";
+  display:block;
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-image:linear-gradient(90deg,rgba(255,255,255,.16),rgba(255,255,255,.10) 50%,rgba(255,255,255,.16)),url("/assets/hero-school-building-bus.webp")!important;
+  background-size:cover!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+  filter:brightness(1.12) contrast(1.06) saturate(1.08)!important;
+  opacity:1!important;
+}
+.hero.hero-welcome-only{position:relative;isolation:isolate;background:#f8fafd!important;overflow:hidden}
+.hero.hero-welcome-only .hero-welcome-only-copy{position:relative;z-index:1}
