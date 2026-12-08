@@ -1011,7 +1011,7 @@ footer *,
   pointer-events:none;
   background-image:
     linear-gradient(90deg,rgba(255,255,255,.72),rgba(255,255,255,.56) 48%,rgba(255,255,255,.72)),
-    url("/assets/hero-school-building-bus.webp");
+    url("/assets/hero-school-building-bus.jpg");
   background-size:cover;
   background-position:center 48%;
   background-repeat:no-repeat;
@@ -1046,7 +1046,7 @@ footer *,
   .hero::after{
     background-image:
       linear-gradient(180deg,rgba(255,255,255,.74),rgba(255,255,255,.62) 55%,rgba(255,255,255,.78)),
-      url("/assets/hero-school-building-bus.webp");
+      url("/assets/hero-school-building-bus.jpg");
     background-position:center center;
   }
   .hero-copy{padding:25px 17px;border-radius:16px;background:rgba(255,255,255,.66)}
@@ -1327,7 +1327,7 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-sans)}
   inset:0;
   z-index:0;
   pointer-events:none;
-  background-image:linear-gradient(90deg,rgba(255,255,255,.16),rgba(255,255,255,.10) 50%,rgba(255,255,255,.16)),url("/assets/hero-school-building-bus.webp")!important;
+  background-image:linear-gradient(90deg,rgba(255,255,255,.16),rgba(255,255,255,.10) 50%,rgba(255,255,255,.16)),url("/assets/hero-school-building-bus.jpg")!important;
   background-size:cover!important;
   background-position:center center!important;
   background-repeat:no-repeat!important;
