@@ -1286,7 +1286,7 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-sans)}
   color:#D50000!important;
   text-shadow:0 2px 5px rgba(255,255,255,.98),0 5px 24px rgba(130,0,0,.30)!important;
 }
-.hero::after{filter:contrast(1.12) saturate(1.08)}
+.hero::after{filter:brightness(1.16) contrast(1.12) saturate(1.08)}
 @media(prefers-reduced-motion:reduce){
   .hero-welcome-slide span{opacity:1;animation:none;filter:none}
 }
@@ -1309,7 +1309,7 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-sans)}
 /* Gallery photo clarity enhancement */
 .gallery-photo-grid .gallery-photo,
 .gallery-photo {
-  filter: contrast(1.12) saturate(1.10) brightness(1.025);
+  filter: contrast(1.12) saturate(1.10) brightness(1.16);
   image-rendering: auto;
   backface-visibility: hidden;
 }
