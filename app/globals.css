@@ -1373,3 +1373,41 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-sans)}
     object-position:center center!important;
   }
 }
+
+
+/* Homepage campus image: use normal document flow, not an absolutely positioned fill image. */
+.school-building-showcase{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  background:#f4efe5!important;
+  line-height:0!important;
+}
+.school-building-showcase img{
+  display:block!important;
+  position:static!important;
+  inset:auto!important;
+  width:100%!important;
+  height:auto!important;
+  max-height:78vh!important;
+  min-height:0!important;
+  margin:0 auto!important;
+  padding:0!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  opacity:1!important;
+  visibility:visible!important;
+  filter:none!important;
+}
+@media(max-width:760px){
+  .school-building-showcase img{
+    width:100%!important;
+    height:auto!important;
+    max-height:none!important;
+  }
+}
