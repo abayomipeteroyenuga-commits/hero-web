@@ -1336,3 +1336,40 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-sans)}
 }
 .hero.hero-welcome-only{position:relative;isolation:isolate;background:#f8fafd!important;overflow:hidden}
 .hero.hero-welcome-only .hero-welcome-only-copy{position:relative;z-index:1}
+
+
+/* Homepage hero: render the supplied school photo as a real image element.
+   Remove all welcome-message overlays and background pseudo-elements. */
+.hero.hero-welcome-only{
+  position:relative!important;
+  display:block!important;
+  min-height:clamp(420px,66vw,720px)!important;
+  height:clamp(420px,66vw,720px)!important;
+  padding:0!important;
+  margin:0!important;
+  overflow:hidden!important;
+  background:#f5f1e9!important;
+  isolation:isolate;
+}
+.hero.hero-welcome-only::before,
+.hero.hero-welcome-only::after{display:none!important;content:none!important}
+.hero.hero-welcome-only .homepage-building-image{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  object-position:center 52%!important;
+  display:block!important;
+  z-index:1!important;
+  filter:brightness(1.12) contrast(1.06) saturate(1.08)!important;
+}
+@media(max-width:760px){
+  .hero.hero-welcome-only{
+    height:clamp(300px,72vw,480px)!important;
+    min-height:300px!important;
+  }
+  .hero.hero-welcome-only .homepage-building-image{
+    object-position:center center!important;
+  }
+}
