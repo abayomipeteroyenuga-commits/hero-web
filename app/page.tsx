@@ -34,14 +34,21 @@ export default function Home() {
       <a className="header-cta" href="/admissions">ENQUIRE NOW <span>↗</span></a>
     </header>
 
-    <section className="school-building-showcase" id="home" aria-label="Hero of Knowledge School campus">
+    {/* Freshly rebuilt campus photo section: explicit inline sizing prevents legacy theme CSS from collapsing it. */}
+    <section
+      id="campus-photo"
+      aria-label="Hero of Knowledge School campus"
+      style={{ display: "block", width: "100%", margin: 0, padding: 0, minHeight: 0, height: "auto", overflow: "visible", background: "#f4efe5", lineHeight: 0 }}
+    >
       <img
-        src="/assets/hero-school-building-bus.jpg"
-        alt="Hero of Knowledge School building and school bus"
-        width="1536"
-        height="865"
+        src="/assets/hero-school-building-bus.jpg?v=20261208"
+        alt="Hero of Knowledge School building, entrance and school bus"
+        width={1536}
+        height={865}
+        loading="eager"
         fetchPriority="high"
-        decoding="async"
+        decoding="sync"
+        style={{ display: "block", width: "100%", maxWidth: "100%", height: "auto", minHeight: "0", maxHeight: "none", objectFit: "contain", objectPosition: "center", margin: "0 auto", opacity: 1, visibility: "visible" }}
       />
     </section>
 
