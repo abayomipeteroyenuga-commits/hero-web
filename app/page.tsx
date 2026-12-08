@@ -41,10 +41,10 @@ export default function Home() {
       style={{ display: "block", width: "100%", margin: 0, padding: 0, minHeight: 0, height: "auto", overflow: "visible", background: "#f4efe5", lineHeight: 0 }}
     >
       <img
-        src="/assets/hero-school-building-bus.jpg?v=20261208"
+        src="/assets/hero-school-building-bus.webp?v=20261208"
         alt="Hero of Knowledge School building, entrance and school bus"
         width={1536}
-        height={865}
+        height={1024}
         loading="eager"
         fetchPriority="high"
         decoding="sync"
