@@ -38,9 +38,10 @@ export default function Home() {
       <Image
         src="/assets/hero-school-building-bus.jpg"
         alt="Hero of Knowledge School building and school bus"
-        fill
+        width={1536}
+        height={865}
         priority
-        sizes="100vw"
+        unoptimized
         className="homepage-building-image"
       />
     </section>
