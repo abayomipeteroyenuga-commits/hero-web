@@ -17,3 +17,5 @@ body{background:#fff}
 .login-card .auth-switch{align-self:flex-start;padding:9px 0}
 .login-card small{text-align:left;max-width:520px}
 @media(max-width:700px){.setup{padding:0}.login-card{min-height:100vh;padding:42px 24px;justify-content:center;border-radius:0;box-shadow:none}.login-card input,.login-card .full{max-width:none}}
+
+.top-signout{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:8px;padding:8px 11px;font-size:12px;font-weight:700}.top-signout:hover{background:#f5f7fb;border-color:#cbd5e1}@media(max-width:700px){.top-actions{gap:7px}.top-signout{padding:7px 9px}.top-signout span{display:inline}}
