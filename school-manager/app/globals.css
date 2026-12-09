@@ -165,3 +165,17 @@ html,body{background:#edf5ff}
 @media(max-width:480px){
   .school-building-photo{height:260px!important}
 }
+
+
+/* Final first-screen finishing details: accessible password control and compact support footer */
+.password-field{position:relative;width:100%;display:flex;align-items:center}
+.password-field input{width:100%;padding-right:76px!important}
+.password-toggle{position:absolute;right:10px;top:50%;transform:translateY(-50%);border:0;background:#edf5ff;color:#2457a6;border-radius:7px;padding:7px 10px;font-size:12px;font-weight:700}
+.password-toggle:hover{background:#dceaff}
+.auth-footer{grid-column:1/-1;width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 8px 4px;border-top:1px solid #dce8f6;color:#718096;font:500 10px 'Inter',sans-serif;letter-spacing:.03em}
+.auth-footer nav{display:flex;align-items:center;gap:20px}
+.auth-footer a{color:#315f9e;text-decoration:none;font-weight:650}
+.auth-footer a:hover{text-decoration:underline}
+.auth-footer small{color:#718096;font-size:10px}
+@media(max-width:850px){.auth-footer{margin-top:10px;flex-wrap:wrap;justify-content:center;text-align:center;padding-top:15px}.auth-footer nav{order:0}.auth-footer>span{width:100%;order:1}.auth-footer small{width:100%;order:2}}
+@media(max-width:480px){.auth-footer nav{gap:16px}.auth-footer{font-size:9px}}
