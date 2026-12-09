@@ -121,3 +121,21 @@ button,input,select,textarea{font-family:'Inter',sans-serif}
 .nav-item{font-weight:550;letter-spacing:-.01em}
 .stat strong{font-variant-numeric:tabular-nums}
 @media(max-width:850px){.login-card{gap:14px}.login-card h1{letter-spacing:-.04em}}
+
+
+/* Light-blue school portal theme */
+:root{--bg:#edf5ff;--line:#dce8f6}
+html,body{background:#edf5ff}
+.setup{background:#edf5ff!important}
+.auth-layout{background:transparent!important}
+.school-building-panel{background:transparent!important}
+.login-card{background:transparent!important}
+.app-shell{background:#edf5ff}
+.main-area{background:#edf5ff}
+.topbar{background:#fff;border-bottom-color:#dce8f6}
+.content{background:transparent}
+.stat,.panel{background:#fff;border-color:#dce8f6}
+.login-card input,.login-card select{background:#fff!important;border-color:#d5e2f1}
+.login-card input:focus,.login-card select:focus{border-color:#6b9bd6;box-shadow:0 0 0 3px #6b9bd61c!important}
+.login-card .primary{background:#2457a6}
+@media(max-width:850px){.setup{background:#edf5ff!important}}
