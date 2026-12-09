@@ -139,3 +139,12 @@ html,body{background:#edf5ff}
 .login-card input:focus,.login-card select:focus{border-color:#6b9bd6;box-shadow:0 0 0 3px #6b9bd61c!important}
 .login-card .primary{background:#2457a6}
 @media(max-width:850px){.setup{background:#edf5ff!important}}
+
+
+/* Match the building image side gutters to the portal's light-blue canvas */
+.setup{background:#edf5ff!important}
+.auth-layout{background:#edf5ff!important}
+.school-building-panel{background:#edf5ff!important}
+.school-building-photo{background-color:#edf5ff!important}
+.building-caption{background:transparent!important}
+@media(max-width:850px){.setup,.auth-layout,.school-building-panel,.school-building-photo{background-color:#edf5ff!important}}
