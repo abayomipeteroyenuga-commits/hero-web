@@ -56,3 +56,17 @@ body{background:#f3f6fb}
 .login-security-note{font-size:12px!important;color:#8490a1!important;margin:12px 0 0!important;line-height:1.6}
 @media(max-width:850px){.setup{padding:24px 18px!important}.auth-layout{min-height:0;grid-template-columns:1fr;gap:16px}.auth-brand-panel .school-crest{width:clamp(220px,48vw,320px);max-height:330px}.login-card{padding:12px 8px 30px!important}.auth-school-name{font-size:22px}.auth-tagline{margin-top:5px}}
 @media(max-width:480px){.auth-brand-panel .school-crest{width:220px}.login-card h1{font-size:32px}.login-card input{min-height:52px}}
+
+
+/* Cool, polished school portal backdrop */
+.setup{background:radial-gradient(ellipse at 16% 20%,#dceaff 0%,transparent 36%),radial-gradient(ellipse at 88% 78%,#fff0ca 0%,transparent 30%),linear-gradient(135deg,#f5f9ff 0%,#fff 52%,#edf4ff 100%)!important}
+.auth-brand-panel .school-crest{width:clamp(300px,34vw,450px);max-height:560px;filter:drop-shadow(0 20px 30px #102b5525)!important}
+.login-card{background:#ffffffd9!important;backdrop-filter:blur(16px);border:1px solid #ffffff!important;border-radius:24px!important;box-shadow:0 22px 65px #102b5518!important}
+.login-card input,.login-card select{background:#fff!important}
+.login-card select{width:100%;min-height:52px;border:1px solid #d9e0e9;border-radius:10px;padding:12px 14px;color:#26364d}
+.request-row{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.request-row p{font-size:12px;color:var(--muted);margin:6px 0 0}
+.request-actions{display:flex;gap:8px;flex-wrap:wrap}
+.request-actions button{padding:9px 13px;font-size:12px}
+@media(max-width:850px){.setup{background:linear-gradient(145deg,#eef5ff,#fff 55%,#fff7e6)!important}.auth-brand-panel .school-crest{width:clamp(230px,45vw,320px)}.login-card{background:#ffffffed!important}}
+@media(max-width:560px){.request-row{align-items:flex-start;flex-direction:column}.request-actions{width:100%}}
