@@ -3,19 +3,23 @@
 .success-note{background:#eaf8f0;color:#176b45;border:1px solid #c9ecd8;border-radius:9px;padding:11px;font-size:12px}.auth-switch{border:0;background:transparent;color:var(--blue);font-size:12px;font-weight:700;padding:7px}
 
 
-/* Full-page white authentication interface */
-:root{--bg:#fff}
-body{background:#fff}
-.setup{min-height:100vh;display:flex;align-items:stretch;justify-content:flex-start;padding:0;background:#fff}
-.login-card{width:100%;max-width:none;min-height:100vh;margin:0;padding:clamp(34px,7vw,88px) clamp(24px,10vw,150px);border-radius:0;box-shadow:none;background:#fff;justify-content:center;gap:15px}
-.login-card .crest{margin-bottom:8px}
+/* Blended authentication landing page: ivory, navy and soft gold */
+:root{--bg:#f3f6fb}
+body{background:#f3f6fb}
+.setup{min-height:100vh;display:flex;align-items:stretch;justify-content:flex-start;padding:0;background:radial-gradient(ellipse at 12% 12%,#fff8e7 0%,transparent 34%),radial-gradient(ellipse at 88% 82%,#dce8f8 0%,transparent 38%),linear-gradient(135deg,#edf2fa 0%,#f8f6ef 48%,#e8eef8 100%);position:relative;isolation:isolate;overflow:hidden}
+.setup:before,.setup:after{content:"";position:absolute;z-index:-1;border:1px solid #d6ad5555;border-radius:50%;pointer-events:none}
+.setup:before{width:460px;height:460px;right:-150px;top:-190px;box-shadow:0 0 0 28px #ffffff30,0 0 0 58px #d6ad5520}
+.setup:after{width:340px;height:340px;left:-150px;bottom:-180px;box-shadow:0 0 0 24px #ffffff40,0 0 0 50px #2457a615}
+.login-card{width:100%;max-width:none;min-height:100vh;margin:0;padding:clamp(34px,7vw,88px) clamp(24px,10vw,150px);border-radius:0;box-shadow:none;background:transparent;justify-content:center;gap:15px;position:relative}
+.login-card .school-crest{filter:drop-shadow(0 10px 18px #102b5520)}
 .login-card h1{font-size:clamp(30px,3.5vw,42px);letter-spacing:-1.2px;color:var(--navy)}
-.login-card>p:not(.eyebrow){max-width:480px;line-height:1.7;font-size:14px;margin-bottom:18px}
+.login-card>p:not(.eyebrow){max-width:480px;line-height:1.7;font-size:14px;margin-bottom:18px;color:#66758a}
 .login-card label{margin-top:10px;color:#34445b}
-.login-card input{max-width:520px;min-height:48px;border-radius:8px;background:#fff}
-.login-card .full{max-width:520px;min-height:48px;margin-top:15px}
+.login-card input{max-width:520px;min-height:48px;border-radius:10px;background:#ffffffd9;border:1px solid #dce3ed;box-shadow:0 3px 12px #102b5508}
+.login-card input:focus{background:#fff;box-shadow:0 0 0 3px #2457a618}
+.login-card .full{max-width:520px;min-height:49px;margin-top:15px;box-shadow:0 8px 18px #2457a626}
 .login-card .auth-switch{align-self:flex-start;padding:9px 0}
 .login-card small{text-align:left;max-width:520px}
-@media(max-width:700px){.setup{padding:0}.login-card{min-height:100vh;padding:42px 24px;justify-content:center;border-radius:0;box-shadow:none}.login-card input,.login-card .full{max-width:none}}
+@media(max-width:700px){.setup{padding:0}.login-card{min-height:100vh;padding:42px 24px;justify-content:center;border-radius:0;box-shadow:none}.login-card input,.login-card .full{max-width:none}.setup:before{width:300px;height:300px;right:-180px;top:-140px}.setup:after{width:230px;height:230px;left:-150px;bottom:-140px}}
 
 .top-signout{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:8px;padding:8px 11px;font-size:12px;font-weight:700}.top-signout:hover{background:#f5f7fb;border-color:#cbd5e1}@media(max-width:700px){.top-actions{gap:7px}.top-signout{padding:7px 9px}.top-signout span{display:inline}}
