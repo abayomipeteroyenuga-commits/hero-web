@@ -1426,3 +1426,64 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-sans)}
     background: #f4efe5;
   }
 }
+
+
+/* Official school crest: consistent, clear presentation everywhere it appears.
+   Preserve the approved artwork and colours; improve only its display size and clarity. */
+img[src*="hero-of-knowledge-school-logo"] {
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  image-rendering: auto;
+  opacity: 1;
+  visibility: visible;
+  background: #fff;
+  filter: contrast(1.08) saturate(1.04);
+  -webkit-font-smoothing: antialiased;
+}
+.site-header .brand img {
+  width: 76px !important;
+  height: 76px !important;
+  flex: 0 0 76px;
+  padding: 2px;
+  background: #fff;
+}
+.site-header .brand b {
+  color: #071b49;
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: .65px;
+}
+.site-header .brand small {
+  color: #174b9b;
+  font-weight: 800;
+  letter-spacing: 3.4px;
+}
+.footer-brand img {
+  width: 104px !important;
+  height: 104px !important;
+  padding: 3px;
+  background: #fff;
+}
+.hero-image .logo-frame img,
+.founder-art img,
+.founder-portrait img {
+  image-rendering: auto;
+  opacity: 1;
+  visibility: visible;
+}
+@media (max-width: 760px) {
+  .site-header .brand img {
+    width: 64px !important;
+    height: 64px !important;
+    flex-basis: 64px;
+  }
+  .site-header .brand b {
+    font-size: 12px;
+    font-weight: 850;
+  }
+  .footer-brand img {
+    width: 92px !important;
+    height: 92px !important;
+  }
+}
