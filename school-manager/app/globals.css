@@ -70,3 +70,16 @@ body{background:#f3f6fb}
 .request-actions button{padding:9px 13px;font-size:12px}
 @media(max-width:850px){.setup{background:linear-gradient(145deg,#eef5ff,#fff 55%,#fff7e6)!important}.auth-brand-panel .school-crest{width:clamp(230px,45vw,320px)}.login-card{background:#ffffffed!important}}
 @media(max-width:560px){.request-row{align-items:flex-start;flex-direction:column}.request-actions{width:100%}}
+
+
+/* School building replaces the crest on the sign-in screen */
+.school-building-panel{position:relative;min-height:clamp(480px,68vh,720px);width:100%;max-width:590px;margin:auto;border-radius:28px;overflow:hidden;display:flex;align-items:flex-end;justify-content:flex-start;text-align:left;padding:34px;background:#17345d;box-shadow:0 24px 65px #102b5526}
+.school-building-photo{position:absolute;inset:0;background-image:linear-gradient(180deg,#0b24451a 20%,#081d3dcc 100%),url("https://raw.githubusercontent.com/abayomipeteroyenuga-commits/hero-web/main/public/assets/hero-school-building-bus.webp");background-size:cover;background-position:center;background-repeat:no-repeat;transform:scale(1.01)}
+.building-caption{position:relative;z-index:1;color:#fff;max-width:440px}
+.building-caption span{font-size:11px;letter-spacing:2.4px;font-weight:800;color:#f4d38b}
+.building-caption h2{font:800 clamp(25px,3vw,38px)/1.12 Manrope,sans-serif;margin:12px 0;color:#fff;text-shadow:0 2px 16px #061a35aa}
+.building-caption p{font-size:14px;letter-spacing:.5px;color:#f7e7c2;margin:0}
+.school-brand-monogram{width:48px;height:48px;flex:0 0 auto;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#fff,#dbe8fb);border:1px solid #d6ad55;color:#102b55;font:800 17px Manrope;box-shadow:0 5px 14px #061a3530}
+.fallback-school-scene{width:100%;height:180px;border-radius:18px;background:linear-gradient(180deg,#173a67aa,#102b55cc),url("https://raw.githubusercontent.com/abayomipeteroyenuga-commits/hero-web/main/public/assets/hero-school-building-bus.webp") center/cover no-repeat}
+@media(max-width:850px){.school-building-panel{min-height:clamp(260px,38vh,380px);max-width:620px;padding:24px;border-radius:20px}.building-caption h2{font-size:26px}}
+@media(max-width:480px){.school-building-panel{min-height:240px}.building-caption h2{font-size:23px}}
