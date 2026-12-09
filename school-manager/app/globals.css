@@ -148,3 +148,20 @@ html,body{background:#edf5ff}
 .school-building-photo{background-color:#edf5ff!important}
 .building-caption{background:transparent!important}
 @media(max-width:850px){.setup,.auth-layout,.school-building-panel,.school-building-photo{background-color:#edf5ff!important}}
+
+
+/* Harmonise near-white photo areas with the soft-blue page while preserving darker photo detail */
+.school-building-photo{
+  background-color:#edf5ff!important;
+  background-blend-mode:darken!important;
+  height:clamp(420px,63vh,710px)!important;
+  width:106%!important;
+  max-width:106%;
+  margin-inline:-3%;
+}
+@media(max-width:850px){
+  .school-building-photo{height:clamp(270px,41vh,390px)!important;width:100%!important;max-width:100%;margin-inline:0}
+}
+@media(max-width:480px){
+  .school-building-photo{height:260px!important}
+}
