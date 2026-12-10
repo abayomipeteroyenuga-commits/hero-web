@@ -435,3 +435,28 @@ html,body{background:#edf5ff}
   letter-spacing:.09em!important;
   text-decoration:none!important;
 }
+
+
+/* Staff registration modal: contained, aligned and responsive */
+.modal-backdrop{padding:clamp(10px,3vw,28px);overflow-y:auto;align-items:center}
+.staff-modal{width:min(760px,100%);max-width:760px;max-height:calc(100dvh - 32px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;padding:clamp(20px,3vw,30px);gap:20px;box-sizing:border-box}
+.staff-modal *{box-sizing:border-box;min-width:0}
+.staff-modal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.staff-modal-head h2{font:800 22px Manrope,sans-serif;color:var(--navy);margin:0 0 6px}
+.staff-modal-head .eyebrow{margin:0 0 7px}
+.staff-modal-subtitle{font-size:12px;line-height:1.55;color:var(--muted);margin:0}
+.staff-modal .close{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);border-radius:9px;background:#f5f8fc;color:#526176;font-size:21px;line-height:1}
+.staff-form-section{display:flex;flex-direction:column;gap:12px}
+.staff-form-section h3{font:750 12px Inter,sans-serif;letter-spacing:.02em;color:#52647c;margin:0}
+.staff-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;width:100%}
+.staff-field{display:flex;flex-direction:column;gap:7px;width:100%;min-width:0}
+.staff-field label{font-size:12px;font-weight:700;color:#34445b;line-height:1.4}
+.staff-field label span{color:#c04a45}
+.staff-field label small{font-weight:500;color:#8b97a8}
+.staff-field input,.staff-field select,.staff-field textarea{display:block;width:100%;min-width:0;max-width:100%;height:44px;padding:10px 12px;border:1px solid #dce4ef;border-radius:9px;background:#fff;color:#26364b;font:500 13px Inter,sans-serif;outline:none;box-shadow:none}
+.staff-field textarea{height:auto;min-height:88px;resize:vertical;line-height:1.5}
+.staff-field input:focus,.staff-field select:focus,.staff-field textarea:focus{border-color:#6b9bd6;box-shadow:0 0 0 3px #6b9bd61c}
+.staff-modal .staff-notes{width:100%}
+.staff-modal-actions{display:flex;justify-content:flex-end;align-items:center;gap:10px;padding-top:15px;border-top:1px solid var(--line)}
+.staff-modal-actions button{min-width:120px}
+@media(max-width:600px){.modal-backdrop{padding:10px;align-items:flex-start}.staff-modal{max-height:calc(100dvh - 20px);padding:18px 15px;gap:17px;border-radius:14px}.staff-form-grid{grid-template-columns:minmax(0,1fr);gap:12px}.staff-modal-head h2{font-size:19px}.staff-modal-actions{position:sticky;bottom:-18px;background:#fff;padding:14px 0 2px;flex-wrap:wrap}.staff-modal-actions button{flex:1;min-width:0}}
