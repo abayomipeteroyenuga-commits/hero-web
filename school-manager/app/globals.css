@@ -241,3 +241,14 @@ html,body{background:#edf5ff}
     height:100%!important;
   }
 }
+
+
+/* Fine-tune desktop balance: bring the school image and login form closer */
+@media(min-width:851px){
+  .auth-layout{
+    column-gap:clamp(14px,2vw,30px)!important;
+    grid-template-columns:minmax(0,1.12fr) minmax(390px,.88fr)!important;
+  }
+  .school-building-panel{padding-right:0!important}
+  .login-card{padding-left:clamp(16px,2vw,30px)!important}
+}
