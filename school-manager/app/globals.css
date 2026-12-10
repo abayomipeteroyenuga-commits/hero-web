@@ -345,3 +345,38 @@ html,body{background:#edf5ff}
 .auth-footer>span{font-weight:700!important}
 .auth-footer a{font-weight:650!important}
 .auth-footer small{font-weight:500!important}
+
+
+/* Blend the building photograph's bright white areas into the portal's light-blue canvas */
+.school-building-photo{
+  background-color:#edf5ff!important;
+  background-blend-mode:darken!important;
+}
+@media(max-width:850px){
+  .school-building-photo{background-color:#edf5ff!important;background-blend-mode:darken!important}
+}
+/* Discreet Ethan Digitals credit beneath the school portal footer */
+.portal-credit{
+  grid-column:1/-1;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:6px;
+  padding-top:7px;
+  margin-top:2px;
+  border-top:1px solid #dce8f6;
+  font:500 10px/1.5 'Inter',sans-serif;
+  color:#718096;
+  letter-spacing:.015em;
+}
+.portal-credit a{
+  color:#2457a6;
+  font:800 11px/1.5 'Manrope','Inter',sans-serif;
+  letter-spacing:.09em;
+  text-decoration:none;
+}
+.portal-credit a:hover{text-decoration:underline}
+@media(max-width:850px){
+  .portal-credit{padding-top:9px;font-size:10px}
+}
