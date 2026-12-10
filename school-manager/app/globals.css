@@ -243,16 +243,29 @@ html,body{background:#edf5ff}
 }
 
 
-/* Show the complete school building photo while stretching it to meet the login panel */
+/* Final image polish: slightly taller building panel and clean white beneath the bus */
+.school-building-photo{
+  background-color:#fff!important;
+  background-blend-mode:normal!important;
+  box-shadow:none!important;
+}
+.school-building-panel{box-shadow:none!important}
 @media(min-width:851px){
   .auth-layout{
     column-gap:clamp(10px,1.4vw,20px)!important;
     grid-template-columns:minmax(0,1.16fr) minmax(390px,.84fr)!important;
+    grid-template-rows:minmax(660px,1fr) auto!important;
   }
-  .school-building-panel{padding:0!important;overflow:visible!important}
+  .school-building-panel{
+    padding:0!important;
+    overflow:visible!important;
+    min-height:660px!important;
+  }
   .school-building-photo{
     width:100%!important;
     max-width:100%!important;
+    min-height:660px!important;
+    height:100%!important;
     margin:0!important;
     background-size:100% 100%!important;
     background-position:center center!important;
