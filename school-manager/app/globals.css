@@ -471,3 +471,36 @@ html,body{background:#edf5ff}
 .staff-modal .staff-field input[type="email"],.staff-modal .staff-field input[type="tel"],.staff-modal .staff-field input[type="text"],.staff-modal .staff-field input[type="date"]{min-width:0!important;}
 .staff-modal .staff-modal-head,.staff-modal .staff-modal-actions{width:100%!important;max-width:100%!important;min-width:0!important;}
 @media(max-width:600px){.staff-modal{width:calc(100vw - 20px)!important;max-width:calc(100vw - 20px)!important}.staff-modal .staff-form-grid{grid-template-columns:minmax(0,1fr)!important}.staff-modal .staff-field{overflow:visible!important}}
+
+
+/* Inset staff form controls so they sit comfortably inside their sections */
+.staff-modal .staff-form-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:16px 20px!important;
+  padding:0 10px!important;
+  width:100%!important;
+}
+.staff-modal .staff-form-grid>.staff-field{
+  width:calc(100% - 8px)!important;
+  max-width:100%!important;
+  justify-self:center!important;
+  overflow:visible!important;
+}
+.staff-modal .staff-form-grid>.staff-field input,
+.staff-modal .staff-form-grid>.staff-field select{
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  height:44px!important;
+  padding:10px 12px!important;
+  border-radius:9px!important;
+}
+.staff-modal .staff-notes{
+  width:calc(100% - 20px)!important;
+  margin-inline:auto!important;
+}
+@media(max-width:600px){
+  .staff-modal .staff-form-grid{grid-template-columns:minmax(0,1fr)!important;padding:0 4px!important}
+  .staff-modal .staff-form-grid>.staff-field{width:100%!important}
+  .staff-modal .staff-notes{width:100%!important}
+}
