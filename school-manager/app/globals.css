@@ -380,3 +380,58 @@ html,body{background:#edf5ff}
 @media(max-width:850px){
   .portal-credit{padding-top:9px;font-size:10px}
 }
+
+
+/* Hard override: blend the school photo's white pixels into the portal blue */
+.setup .auth-layout,
+.setup .school-building-panel,
+.setup .school-building-photo{
+  background-color:#edf5ff!important;
+}
+.setup .school-building-photo{
+  background-blend-mode:multiply!important;
+  background-repeat:no-repeat!important;
+  box-shadow:none!important;
+  filter:none!important;
+}
+/* Keep the image clear while ensuring pure-white photo areas take the blue canvas colour */
+@media(min-width:851px){
+  .setup .school-building-photo{
+    background-color:#edf5ff!important;
+    background-blend-mode:multiply!important;
+  }
+}
+@media(max-width:850px){
+  .setup .school-building-photo{
+    background-color:#edf5ff!important;
+    background-blend-mode:multiply!important;
+  }
+}
+/* Give the Ethan Digitals credit its own centred footer row on every screen */
+.setup .auth-footer{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  justify-content:space-between!important;
+}
+.setup .auth-footer .portal-credit{
+  display:flex!important;
+  flex:0 0 100%!important;
+  width:100%!important;
+  max-width:100%!important;
+  justify-content:center!important;
+  align-items:center!important;
+  text-align:center!important;
+  margin:8px 0 0!important;
+  padding:10px 0 0!important;
+  border-top:1px solid #dce8f6!important;
+  box-sizing:border-box!important;
+}
+.setup .auth-footer .portal-credit a{
+  display:inline-block!important;
+  color:#2457a6!important;
+  font-family:'Manrope','Inter',sans-serif!important;
+  font-size:11px!important;
+  font-weight:800!important;
+  letter-spacing:.09em!important;
+  text-decoration:none!important;
+}
