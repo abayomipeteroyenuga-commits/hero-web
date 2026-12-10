@@ -230,3 +230,14 @@ html,body{background:#edf5ff}
     background-position:center!important;
   }
 }
+
+
+/* Slightly enlarge the school photo so its visible height balances the full login form */
+@media(min-width:851px){
+  .school-building-photo{
+    background-size:cover!important;
+    background-position:center center!important;
+    min-height:100%!important;
+    height:100%!important;
+  }
+}
