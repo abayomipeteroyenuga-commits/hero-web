@@ -561,3 +561,10 @@ html,body{background:#edf5ff}
 .announcement-publish-toggle{display:flex;align-items:center;gap:9px;margin:14px 0;color:#53627a;font-size:13px}
 .announcement-publish-toggle input{width:16px;height:16px}
 @media(max-width:640px){.announcement-card{padding:16px}.announcement-card-top{align-items:flex-start}.announcement-modal{padding:20px}}
+
+
+/* Academic session and term management */
+.academic-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.academic-modal{width:min(620px,calc(100vw - 32px))}
+.academic-modal .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.academic-modal .two{grid-template-columns:1fr}.academic-actions{gap:8px}}
