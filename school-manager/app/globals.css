@@ -529,3 +529,10 @@ html,body{background:#edf5ff}
   .staff-modal .staff-form-grid>.staff-field{width:100%!important}
   .staff-modal .staff-notes{width:100%!important}
 }
+
+.staff-assignment-panel{margin-top:18px}
+.staff-assignment-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;align-items:end;padding:18px;background:#f7faff;border:1px solid #e2ebf7;border-radius:12px;margin-bottom:20px}
+.staff-assignment-form label{display:flex;flex-direction:column;gap:7px;min-width:0;font-size:12px;font-weight:700;color:#34445b}
+.staff-assignment-form select{width:100%;min-width:0;height:44px;padding:10px 12px;border:1px solid #dce4ef;border-radius:9px;background:#fff;color:#26364b;font:500 13px Inter,sans-serif}
+.staff-assignment-form button{min-height:44px;justify-self:start}
+@media(max-width:600px){.staff-assignment-form{grid-template-columns:minmax(0,1fr);padding:14px}.staff-assignment-form button{width:100%}}
