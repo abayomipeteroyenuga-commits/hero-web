@@ -504,3 +504,28 @@ html,body{background:#edf5ff}
   .staff-modal .staff-form-grid>.staff-field{width:100%!important}
   .staff-modal .staff-notes{width:100%!important}
 }
+
+
+/* Expand the complete staff registration dialog for a more spacious form */
+.staff-modal{
+  width:min(900px,calc(100vw - 40px))!important;
+  max-width:900px!important;
+  padding:clamp(28px,4vw,40px)!important;
+  gap:24px!important;
+  max-height:calc(100dvh - 40px)!important;
+}
+.staff-modal .staff-form-section{gap:16px!important}
+.staff-modal .staff-form-grid{column-gap:26px!important;row-gap:18px!important}
+.staff-modal .staff-form-grid>.staff-field{width:calc(100% - 12px)!important}
+.staff-modal .staff-notes{width:calc(100% - 24px)!important}
+@media(max-width:600px){
+  .staff-modal{
+    width:calc(100vw - 20px)!important;
+    max-width:calc(100vw - 20px)!important;
+    padding:20px 16px!important;
+    gap:18px!important;
+  }
+  .staff-modal .staff-form-grid{row-gap:14px!important}
+  .staff-modal .staff-form-grid>.staff-field{width:100%!important}
+  .staff-modal .staff-notes{width:100%!important}
+}
