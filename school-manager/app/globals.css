@@ -243,12 +243,20 @@ html,body{background:#edf5ff}
 }
 
 
-/* Fine-tune desktop balance: bring the school image and login form closer */
+/* Show the complete school building photo while stretching it to meet the login panel */
 @media(min-width:851px){
   .auth-layout{
-    column-gap:clamp(14px,2vw,30px)!important;
-    grid-template-columns:minmax(0,1.12fr) minmax(390px,.88fr)!important;
+    column-gap:clamp(10px,1.4vw,20px)!important;
+    grid-template-columns:minmax(0,1.16fr) minmax(390px,.84fr)!important;
   }
-  .school-building-panel{padding-right:0!important}
-  .login-card{padding-left:clamp(16px,2vw,30px)!important}
+  .school-building-panel{padding:0!important;overflow:visible!important}
+  .school-building-photo{
+    width:100%!important;
+    max-width:100%!important;
+    margin:0!important;
+    background-size:100% 100%!important;
+    background-position:center center!important;
+    background-repeat:no-repeat!important;
+  }
+  .login-card{padding-left:clamp(12px,1.5vw,22px)!important}
 }
