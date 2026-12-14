@@ -25,7 +25,7 @@ export async function POST(request: NextRequest) {
     const fullName = String(body.full_name || '').trim();
     const email = String(body.email || '').trim().toLowerCase();
     const role = String(body.role || '').trim().toLowerCase();
-    if (!fullName || !email || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email) || !allowedRoles.has(role)) {
+    if (!fullName || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !allowedRoles.has(role)) {
       return NextResponse.json({ error: 'Enter a valid staff name, email address and permitted access role.' }, { status: 400 });
     }
 
