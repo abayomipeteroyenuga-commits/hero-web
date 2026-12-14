@@ -42,7 +42,7 @@ export default function ParentPortal() {
     async function loadParentData() {
       setLoading(true); setError('');
       const { error: linkError } = await client!.rpc('link_parent_children');
-      if (linkError && !/Please verify your email address/i.test(linkError.message)) {
+      if (linkError) {
         if (active) { setError(linkError.message); setLoading(false); }
         return;
       }
