@@ -52,6 +52,31 @@ export default function Home() {
       />
     </section>
 
+    <section
+      id="our-learners"
+      aria-labelledby="our-learners-heading"
+      style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: "2.5rem", padding: "4.5rem 7vw", background: "#f8f6f1", overflow: "hidden" }}
+    >
+      <div style={{ flex: "1 1 280px", maxWidth: "520px" }}>
+        <label className="eyebrow">OUR LEARNERS, OUR PRIDE</label>
+        <h2 id="our-learners-heading" style={{ margin: "1rem 0", color: "#14264b", lineHeight: 1.12 }}>
+          Growing confident minds.<br /><em>Building bright futures.</em>
+        </h2>
+        <p className="lead">Every child is valued, encouraged and given room to discover their strengths. At Hero of Knowledge School, learning is a journey we build together.</p>
+      </div>
+      <div style={{ flex: "0 1 460px", width: "100%", maxWidth: "460px", alignSelf: "flex-end" }}>
+        <img
+          src="/assets/hero-school-pupils.webp"
+          alt="Six Hero of Knowledge School pupils wearing their blue and yellow school uniforms"
+          width={350}
+          height={360}
+          loading="lazy"
+          decoding="async"
+          style={{ display: "block", width: "100%", height: "auto", objectFit: "contain", margin: "0 auto", filter: "drop-shadow(0 18px 18px rgba(20, 38, 75, 0.12))" }}
+        />
+      </div>
+    </section>
+
     <section className="section home-welcome">
       <label className="eyebrow">A WARM WELCOME</label>
       <div className="split"><h2>Every child's journey<br/>deserves a <em>great beginning.</em></h2><div><p className="lead">At Hero of Knowledge Nursery and Primary School, we believe every child has the ability to learn, grow and make a meaningful contribution to society.</p><p>We invite families to discover our history, values, educational stages and the community that makes our school special.</p></div></div>
